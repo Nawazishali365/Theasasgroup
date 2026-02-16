@@ -1,0 +1,28 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <!-- <rect width="200" height="200" fill="#F8FAFC"/> -->
+  
+  <!-- The Monogram 'A' - Concept 1 Geometry -->
+  <g transform="translate(50, 40) scale(0.4)"> <!-- Scaled to fit 200x200 viewbox similar to previous logic -->
+    <defs>
+      <linearGradient id="gradFinal" x1="0" y1="0" x2="250" y2="250" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#D4AF37"/>
+        <stop offset="100%" stop-color="#B89628"/>
+      </linearGradient>
+    </defs>
+    
+    <!-- Left Pillar -->
+    <!-- Original path from Concept 1: d="M70 250 L125 50 L155 50 L100 250 H70Z" -->
+    <path d="M70 250 L125 50 L155 50 L100 250 H70Z" fill="url(#gradFinal)"/>
+    
+    <!-- Right Pillar -->
+    <!-- Original path from Concept 1: d="M180 250 L125 50 L155 50 L210 250 H180Z" -->
+    <path d="M180 250 L125 50 L155 50 L210 250 H180Z" fill="url(#gradFinal)"/>
+    
+    <!-- Crossbar REMOVED -->
+    <!-- <rect x="95" y="160" width="90" height="15" fill="#0F172A"/> -->
+    
+    <!-- Base Foundation Line (Retained as per Concept 1 aesthetic) -->
+    <rect x="50" y="270" width="180" height="5" fill="#0F172A"/> 
+  </g>
+</svg>

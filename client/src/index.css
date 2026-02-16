@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    background-color: #F3F4F6;
+    color: #334155;
+}
+
+.unit-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 2rem;
+    box-shadow: 14px 14px 28px #d1d5db, -14px -14px 28px #ffffff;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.unit-card:hover {
+    transform: translateY(-8px);
+    background: #ffffff;
+    border-color: rgba(212, 175, 55, 0.3);
+    box-shadow: 0 30px 60px -10px rgba(0, 0, 0, 0.1);
+}
+
+.acronym-letter {
+    font-size: 8rem;
+    line-height: 1;
+    font-weight: 800;
+    color: #f1f5f9;
+    position: absolute;
+    top: -2rem;
+    right: -1rem;
+    z-index: 0;
+    font-family: 'Playfair Display', serif;
+    transition: all 0.5s ease;
+}
+
+.unit-card:hover .acronym-letter {
+    color: #f8fafc;
+    transform: scale(1.1) rotate(5deg);
+}
+
+.bg-pattern {
+    background-size: 40px 40px;
+    mask-image: linear-gradient(to bottom, transparent, 5%, white, 95%, transparent);
+    -webkit-mask-image: linear-gradient(to bottom, transparent, 5%, white, 95%, transparent);
+    opacity: 0.5;
+}
+
+#bg-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.4;
+}
+
+/* Apex Dark Theme Styles */
+.bg-gradient-radial {
+    background: radial-gradient(ellipse at top, rgba(59, 130, 246, 0.1), transparent 70%);
+}
